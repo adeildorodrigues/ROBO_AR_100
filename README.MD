@@ -1,0 +1,9 @@
+README.md
+
+AR_100.mq5
+
+docs/
+    DOCUMENTACAO_OFICIAL.md
+    PAINEL.md
+    PARAMETROS.md
+    REGRAS.md
